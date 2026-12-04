@@ -41,7 +41,7 @@ The extracted scene may still reference resources from the original project.
 
 ## Requirements
 
-- Godot 4.6.1
+- Godot 4.6 +
 - EditorPlugin support
 
 ## License
